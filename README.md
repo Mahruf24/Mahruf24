@@ -1,85 +1,45 @@
-
+<!-- Banner Header (Ganti link gambar jika kamu sudah mengunggah gambar anime ungu milikmu sendiri) -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:581c87,100:7e22ce&height=200&section=header&text=Code%20•%20Learn%20•%20Build&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=A%20Better%20Tomorrow%20|%20Dream%20Big%20Keep%20Coding&descAlignY=60&descSize=16" />
+</div>
 
-# 👋 Hi, I'm Mahruf!
+### 👋 Hi, I'm Mahruf!
+I am an Informatics student who loves coding, learning new technologies, and exploring the world of software development.
 
-### 💻 Informatics Student | Web Developer
+<!-- Tech Stack Badges -->
+<p align="left">
+  <img src="https://img.shields.io/badge/PHP-1e1b4b?style=for-the-badge&logo=php&logoColor=818cf8" />
+  <img src="https://img.shields.io/badge/Python-1e1b4b?style=for-the-badge&logo=python&logoColor=facc15" />
+  <img src="https://img.shields.io/badge/JavaScript-1e1b4b?style=for-the-badge&logo=javascript&logoColor=fde047" />
+  <img src="https://img.shields.io/badge/MySQL-1e1b4b?style=for-the-badge&logo=mysql&logoColor=38bdf8" />
+  <br/>
+  <img src="https://img.shields.io/badge/Laravel-1e1b4b?style=for-the-badge&logo=laravel&logoColor=f87171" />
+  <img src="https://img.shields.io/badge/React-1e1b4b?style=for-the-badge&logo=react&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1e1b4b?style=for-the-badge&logo=tailwind-css&logoColor=2dd4bf" />
+  <img src="https://img.shields.io/badge/Git-1e1b4b?style=for-the-badge&logo=git&logoColor=fb923c" />
+</p>
 
-*Code • Learn • Build • Innovate*
+---
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/USERNAME)
-[![Profile Views](https://komarev.com/ghpvc/?username=USERNAME&color=8A2BE2&style=for-the-badge)](https://github.com/USERNAME)
-
+### 📊 GitHub Statistics
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Mahruf24&show_icons=true&bg_color=0f0c29&title_color=a855f7&icon_color=c084fc&text_color=e2e8f0&border_color=581c87&include_all_commits=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahruf24&layout=compact&bg_color=0f0c29&title_color=a855f7&text_color=e2e8f0&border_color=581c87"/>
 </div>
 
 ---
 
-## 🌌 About Me
-
-- 🎓 Mahasiswa S1 Informatika
-- 🏫 Universitas Mega Buana Palopo
-- 💻 Interested in Software Development
-- 🚀 Currently learning Web Development
-- 🎯 Passionate about technology and innovation
-- 🎮 Gaming enthusiast
-
----
-
-## ⚡ Tech Stack
-
+### 🔥 Contribution Graph
 <div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahruf24&bg_color=0f0c29&color=c084fc&line=a855f7&point=ffffff&area=true&hide_border=false&border_color=581c87" />
 </div>
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BC8CFF&icon_color=8A2BE2" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BC8CFF" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=BC8CFF&currStreakLabel=BC8CFF" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| Web Penjualan | Aplikasi penjualan berbasis PHP dan MySQL |
-| SIAK Project | Sistem Informasi Akademik |
-| Analisis Sentimen | Analisis review aplikasi menggunakan Python |
-| Booking Ruangan | Aplikasi pemesanan ruangan berbasis web |
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/USERNAME)
-
-</div>
-
----
-
-<div align="center">
-
-### 💜 "Dream Big, Keep Coding!"
-
-*Thanks for visiting my GitHub profile!*
-
-</div>
+### 🌐 Connect With Me
+<p align="left">
+  <a href="https://github.com/Mahruf24"><img src="https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=c084fc" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-1e1b4b?style=for-the-badge&logo=linkedin&logoColor=c084fc" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/YouTube-1e1b4b?style=for-the-badge&logo=youtube&logoColor=c084fc" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Discord-1e1b4b?style=for-the-badge&logo=discord&logoColor=c084fc" /></a>
+</p>

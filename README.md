@@ -56,20 +56,11 @@
 <!-- Footer & Sosial Media -->
 <div align="center">
   <h3>🌐 Connect With Me</h3>
-  <a href="https://github.com/Mahruf24">
+  <a href="https://github.com/Mahruf24" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=c084fc" />
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8" />
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=f472b6" />
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=f87171" />
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=818cf8" />
+  <a href="https://www.instagram.com/mahruf01_24" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@mahruf01__24-0d1117?style=for-the-badge&logo=instagram&logoColor=f472b6" />
   </a>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=Mahruf24&label=Profile%20Views&color=7e22ce&style=flat-square" alt="Profile Views" />
